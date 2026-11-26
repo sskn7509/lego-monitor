@@ -75,12 +75,5 @@
     "regular_price": 4480,
     "sale_price": 3136,
     "discount": 30
-  },
-  "https://www.lego.com/ja-jp/product/volvo-ec500-hybrid-excavator-42215": {
-    "name": "Volvo EC500 Hybrid 掘削機",
-    "url": "https://www.lego.com/ja-jp/product/volvo-ec500-hybrid-excavator-42215",
-    "regular_price": 69980,
-    "sale_price": 48986,
-    "discount": 30
   }
 }
