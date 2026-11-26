@@ -20,11 +20,11 @@
     "sale_price": 9786,
     "discount": 30
   },
-  "https://www.lego.com/ja-jp/product/ducati-panigale-v4-s-motorcycle-42202": {
-    "name": "Ducati Panigale V4 S",
-    "url": "https://www.lego.com/ja-jp/product/ducati-panigale-v4-s-motorcycle-42202",
-    "regular_price": 34980,
-    "sale_price": 24486,
+  "https://www.lego.com/ja-jp/product/jabbas-sail-barge-75397": {
+    "name": "ジャバのセール・バージ™",
+    "url": "https://www.lego.com/ja-jp/product/jabbas-sail-barge-75397",
+    "regular_price": 87980,
+    "sale_price": 61586,
     "discount": 30
   },
   "https://www.lego.com/ja-jp/product/grand-piano-21323": {
@@ -46,13 +46,6 @@
     "url": "https://www.lego.com/ja-jp/product/himeji-castle-21060",
     "regular_price": 26980,
     "sale_price": 18886,
-    "discount": 30
-  },
-  "https://www.lego.com/ja-jp/product/jabbas-sail-barge-75397": {
-    "name": "ジャバのセール・バージ™",
-    "url": "https://www.lego.com/ja-jp/product/jabbas-sail-barge-75397",
-    "regular_price": 87980,
-    "sale_price": 61586,
     "discount": 30
   },
   "https://www.lego.com/ja-jp/product/willy-wonka-the-chocolate-factory-21360": {
@@ -81,6 +74,13 @@
     "url": "https://www.lego.com/ja-jp/product/mclaren-f1-team-mcl38-race-car-77251",
     "regular_price": 4480,
     "sale_price": 3136,
+    "discount": 30
+  },
+  "https://www.lego.com/ja-jp/product/volvo-ec500-hybrid-excavator-42215": {
+    "name": "Volvo EC500 Hybrid 掘削機",
+    "url": "https://www.lego.com/ja-jp/product/volvo-ec500-hybrid-excavator-42215",
+    "regular_price": 69980,
+    "sale_price": 48986,
     "discount": 30
   }
 }
