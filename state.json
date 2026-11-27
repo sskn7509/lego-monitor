@@ -34,13 +34,6 @@
     "sale_price": 21686,
     "discount": 30
   },
-  "https://www.lego.com/ja-jp/product/himeji-castle-21060": {
-    "name": "姫路城",
-    "url": "https://www.lego.com/ja-jp/product/himeji-castle-21060",
-    "regular_price": 26980,
-    "sale_price": 18886,
-    "discount": 30
-  },
   "https://www.lego.com/ja-jp/product/arcade-machine-40805": {
     "name": "アーケードゲーム機",
     "url": "https://www.lego.com/ja-jp/product/arcade-machine-40805",
