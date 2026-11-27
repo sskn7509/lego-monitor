@@ -20,13 +20,6 @@
     "sale_price": 9786,
     "discount": 30
   },
-  "https://www.lego.com/ja-jp/product/jabbas-sail-barge-75397": {
-    "name": "ジャバのセール・バージ™",
-    "url": "https://www.lego.com/ja-jp/product/jabbas-sail-barge-75397",
-    "regular_price": 87980,
-    "sale_price": 61586,
-    "discount": 30
-  },
   "https://www.lego.com/ja-jp/product/lamborghini-countach-5000-quattrovalvole-10337": {
     "name": "Lamborghini Countach 5000 Quattrovalvole",
     "url": "https://www.lego.com/ja-jp/product/lamborghini-countach-5000-quattrovalvole-10337",
@@ -41,6 +34,13 @@
     "sale_price": 18886,
     "discount": 30
   },
+  "https://www.lego.com/ja-jp/product/jabbas-sail-barge-75397": {
+    "name": "ジャバのセール・バージ™",
+    "url": "https://www.lego.com/ja-jp/product/jabbas-sail-barge-75397",
+    "regular_price": 87980,
+    "sale_price": 61586,
+    "discount": 30
+  },
   "https://www.lego.com/ja-jp/product/flower-arrangement-10345": {
     "name": "フラワーアレンジメント",
     "url": "https://www.lego.com/ja-jp/product/flower-arrangement-10345",
@@ -51,13 +51,6 @@
   "https://www.lego.com/ja-jp/product/visa-cash-app-rb-vcarb-01-f1-race-car-77246": {
     "name": "Visa Cash App RB VCARB 01 F1® レースカー",
     "url": "https://www.lego.com/ja-jp/product/visa-cash-app-rb-vcarb-01-f1-race-car-77246",
-    "regular_price": 4480,
-    "sale_price": 3136,
-    "discount": 30
-  },
-  "https://www.lego.com/ja-jp/product/mclaren-f1-team-mcl38-race-car-77251": {
-    "name": "McLaren F1® Team MCL38 レースカー",
-    "url": "https://www.lego.com/ja-jp/product/mclaren-f1-team-mcl38-race-car-77251",
     "regular_price": 4480,
     "sale_price": 3136,
     "discount": 30
