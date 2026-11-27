@@ -20,18 +20,18 @@
     "sale_price": 9786,
     "discount": 30
   },
-  "https://www.lego.com/ja-jp/product/lamborghini-countach-5000-quattrovalvole-10337": {
-    "name": "Lamborghini Countach 5000 Quattrovalvole",
-    "url": "https://www.lego.com/ja-jp/product/lamborghini-countach-5000-quattrovalvole-10337",
-    "regular_price": 30980,
-    "sale_price": 21686,
-    "discount": 30
-  },
   "https://www.lego.com/ja-jp/product/jabbas-sail-barge-75397": {
     "name": "ジャバのセール・バージ™",
     "url": "https://www.lego.com/ja-jp/product/jabbas-sail-barge-75397",
     "regular_price": 87980,
     "sale_price": 61586,
+    "discount": 30
+  },
+  "https://www.lego.com/ja-jp/product/lamborghini-countach-5000-quattrovalvole-10337": {
+    "name": "Lamborghini Countach 5000 Quattrovalvole",
+    "url": "https://www.lego.com/ja-jp/product/lamborghini-countach-5000-quattrovalvole-10337",
+    "regular_price": 30980,
+    "sale_price": 21686,
     "discount": 30
   },
   "https://www.lego.com/ja-jp/product/arcade-machine-40805": {
