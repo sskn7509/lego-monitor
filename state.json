@@ -40,12 +40,5 @@
     "regular_price": 6480,
     "sale_price": 4536,
     "discount": 30
-  },
-  "https://www.lego.com/ja-jp/product/baby-elephant-in-the-sky-40814": {
-    "name": "雲の上の赤ちゃんゾウ",
-    "url": "https://www.lego.com/ja-jp/product/baby-elephant-in-the-sky-40814",
-    "regular_price": 4980,
-    "sale_price": 3486,
-    "discount": 30
   }
 }
