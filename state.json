@@ -27,18 +27,18 @@
     "sale_price": 21686,
     "discount": 30
   },
+  "https://www.lego.com/ja-jp/product/rides-gaming-race-car-60484": {
+    "name": "ライド – ゲームレーサー",
+    "url": "https://www.lego.com/ja-jp/product/rides-gaming-race-car-60484",
+    "regular_price": 1380,
+    "sale_price": 966,
+    "discount": 30
+  },
   "https://www.lego.com/ja-jp/product/flower-arrangement-10345": {
     "name": "フラワーアレンジメント",
     "url": "https://www.lego.com/ja-jp/product/flower-arrangement-10345",
     "regular_price": 18980,
     "sale_price": 13286,
-    "discount": 30
-  },
-  "https://www.lego.com/ja-jp/product/mini-disney-ariels-castle-40708": {
-    "name": "ディズニー・ミニ アリエルのお城",
-    "url": "https://www.lego.com/ja-jp/product/mini-disney-ariels-castle-40708",
-    "regular_price": 6480,
-    "sale_price": 4536,
     "discount": 30
   }
 }
