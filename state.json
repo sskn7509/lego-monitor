@@ -1,23 +1,51 @@
 {
-  "https://www.lego.com/ja-jp/product/williams-racing-fw14b-nigel-mansell-10353": {
-    "name": "Williams Racing FW14B & Nigel Mansell",
-    "url": "https://www.lego.com/ja-jp/product/williams-racing-fw14b-nigel-mansell-10353",
-    "regular_price": 13980,
-    "sale_price": 9786,
-    "discount": 30
+  "https://www.lego.com/ja-jp/product/mosaic-maker-40179": {
+    "name": "レゴ®モザイクメーカー",
+    "url": "https://www.lego.com/ja-jp/product/mosaic-maker-40179",
+    "regular_price": 15980,
+    "sale_price": 12784,
+    "discount": 20
+  },
+  "https://www.lego.com/ja-jp/product/chevrolet-corvette-stingray-blue-42217": {
+    "name": "Chevrolet Corvette Stingray＜ブルー＞",
+    "url": "https://www.lego.com/ja-jp/product/chevrolet-corvette-stingray-blue-42217",
+    "regular_price": 9980,
+    "sale_price": 7984,
+    "discount": 20
+  },
+  "https://www.lego.com/ja-jp/product/volvo-l120-electric-wheel-loader-42209": {
+    "name": "Volvo L120 Electric トラクターショベル",
+    "url": "https://www.lego.com/ja-jp/product/volvo-l120-electric-wheel-loader-42209",
+    "regular_price": 16980,
+    "sale_price": 13584,
+    "discount": 20
+  },
+  "https://www.lego.com/ja-jp/product/f1-display-truck-with-audi-f1-race-car-60493": {
+    "name": "F1® ディスプレイ輸送トラックと Audi F1® レースカー",
+    "url": "https://www.lego.com/ja-jp/product/f1-display-truck-with-audi-f1-race-car-60493",
+    "regular_price": 7480,
+    "sale_price": 5984,
+    "discount": 20
+  },
+  "https://www.lego.com/ja-jp/product/goldies-cosy-house-77058": {
+    "name": "キャラメルのちいさなおうち",
+    "url": "https://www.lego.com/ja-jp/product/goldies-cosy-house-77058",
+    "regular_price": 2980,
+    "sale_price": 2384,
+    "discount": 20
+  },
+  "https://www.lego.com/ja-jp/product/tranquil-garden-10315": {
+    "name": "禅ガーデン",
+    "url": "https://www.lego.com/ja-jp/product/tranquil-garden-10315",
+    "regular_price": 17980,
+    "sale_price": 14384,
+    "discount": 20
   },
   "https://www.lego.com/ja-jp/product/river-steamboat-21356": {
     "name": "蒸気船",
     "url": "https://www.lego.com/ja-jp/product/river-steamboat-21356",
     "regular_price": 57980,
     "sale_price": 40586,
-    "discount": 30
-  },
-  "https://www.lego.com/ja-jp/product/polaroid-onestep-sx-70-camera-21345": {
-    "name": "ポラロイド ワンステップ SX-70",
-    "url": "https://www.lego.com/ja-jp/product/polaroid-onestep-sx-70-camera-21345",
-    "regular_price": 13980,
-    "sale_price": 9786,
     "discount": 30
   },
   "https://www.lego.com/ja-jp/product/rides-gaming-race-car-60484": {
@@ -32,6 +60,13 @@
     "url": "https://www.lego.com/ja-jp/product/mini-disney-ariels-castle-40708",
     "regular_price": 6480,
     "sale_price": 4536,
+    "discount": 30
+  },
+  "https://www.lego.com/ja-jp/product/williams-racing-fw14b-nigel-mansell-10353": {
+    "name": "Williams Racing FW14B & Nigel Mansell",
+    "url": "https://www.lego.com/ja-jp/product/williams-racing-fw14b-nigel-mansell-10353",
+    "regular_price": 13980,
+    "sale_price": 9786,
     "discount": 30
   }
 }
