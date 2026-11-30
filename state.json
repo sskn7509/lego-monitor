@@ -54,5 +54,12 @@
     "regular_price": 6480,
     "sale_price": 4536,
     "discount": 30
+  },
+  "https://www.lego.com/ja-jp/product/williams-racing-fw14b-nigel-mansell-10353": {
+    "name": "Williams Racing FW14B & Nigel Mansell",
+    "url": "https://www.lego.com/ja-jp/product/williams-racing-fw14b-nigel-mansell-10353",
+    "regular_price": 13980,
+    "sale_price": 9786,
+    "discount": 30
   }
 }
