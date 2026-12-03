@@ -62,13 +62,6 @@
     "sale_price": 3486,
     "discount": 30
   },
-  "https://www.lego.com/ja-jp/product/megatron-robot-vehicle-40924": {
-    "name": "Megatron ロボット＆ビークル",
-    "url": "https://www.lego.com/ja-jp/product/megatron-robot-vehicle-40924",
-    "regular_price": 3780,
-    "sale_price": 2646,
-    "discount": 30
-  },
   "https://www.lego.com/ja-jp/product/durrr-burger-restaurant-77076": {
     "name": "ダーバーガー レストラン",
     "url": "https://www.lego.com/ja-jp/product/durrr-burger-restaurant-77076",
@@ -95,6 +88,13 @@
     "url": "https://www.lego.com/ja-jp/product/windmill-village-hut-75636",
     "regular_price": 4980,
     "sale_price": 3486,
+    "discount": 30
+  },
+  "https://www.lego.com/ja-jp/product/megatron-robot-vehicle-40924": {
+    "name": "Megatron ロボット＆ビークル",
+    "url": "https://www.lego.com/ja-jp/product/megatron-robot-vehicle-40924",
+    "regular_price": 3780,
+    "sale_price": 2646,
     "discount": 30
   },
   "https://www.lego.com/ja-jp/product/fast-and-furious-toyota-supra-mk4-42204": {
