@@ -97,18 +97,18 @@
     "sale_price": 3486,
     "discount": 30
   },
-  "https://www.lego.com/ja-jp/product/moneygram-haas-f1-team-vf-24-race-car-77250": {
-    "name": "MoneyGram Haas F1® Team VF-24 レースカー",
-    "url": "https://www.lego.com/ja-jp/product/moneygram-haas-f1-team-vf-24-race-car-77250",
-    "regular_price": 4480,
-    "sale_price": 3136,
-    "discount": 30
-  },
   "https://www.lego.com/ja-jp/product/the-goblet-of-fire-figures-40791": {
     "name": "炎のゴブレット フィギュア",
     "url": "https://www.lego.com/ja-jp/product/the-goblet-of-fire-figures-40791",
     "regular_price": 8280,
     "sale_price": 5796,
+    "discount": 30
+  },
+  "https://www.lego.com/ja-jp/product/moneygram-haas-f1-team-vf-24-race-car-77250": {
+    "name": "MoneyGram Haas F1® Team VF-24 レースカー",
+    "url": "https://www.lego.com/ja-jp/product/moneygram-haas-f1-team-vf-24-race-car-77250",
+    "regular_price": 4480,
+    "sale_price": 3136,
     "discount": 30
   },
   "https://www.lego.com/ja-jp/product/aston-martin-aramco-f1-amr24-race-car-77245": {
