@@ -34,18 +34,18 @@
     "sale_price": 3136,
     "discount": 30
   },
-  "https://www.lego.com/ja-jp/product/mclaren-f1-team-mcl38-race-car-77251": {
-    "name": "McLaren F1® Team MCL38 レースカー",
-    "url": "https://www.lego.com/ja-jp/product/mclaren-f1-team-mcl38-race-car-77251",
-    "regular_price": 4480,
-    "sale_price": 3136,
-    "discount": 30
-  },
   "https://www.lego.com/ja-jp/product/peely-sparkplugs-camp-77075": {
     "name": "ピーリーとスパークプラグのキャンプ場",
     "url": "https://www.lego.com/ja-jp/product/peely-sparkplugs-camp-77075",
     "regular_price": 2980,
     "sale_price": 2086,
+    "discount": 30
+  },
+  "https://www.lego.com/ja-jp/product/mclaren-f1-team-mcl38-race-car-77251": {
+    "name": "McLaren F1® Team MCL38 レースカー",
+    "url": "https://www.lego.com/ja-jp/product/mclaren-f1-team-mcl38-race-car-77251",
+    "regular_price": 4480,
+    "sale_price": 3136,
     "discount": 30
   },
   "https://www.lego.com/ja-jp/product/baby-elephant-in-the-sky-40814": {
@@ -90,18 +90,18 @@
     "sale_price": 6986,
     "discount": 30
   },
-  "https://www.lego.com/ja-jp/product/windmill-village-hut-75636": {
-    "name": "フーシャ村",
-    "url": "https://www.lego.com/ja-jp/product/windmill-village-hut-75636",
-    "regular_price": 4980,
-    "sale_price": 3486,
-    "discount": 30
-  },
   "https://www.lego.com/ja-jp/product/the-goblet-of-fire-figures-40791": {
     "name": "炎のゴブレット フィギュア",
     "url": "https://www.lego.com/ja-jp/product/the-goblet-of-fire-figures-40791",
     "regular_price": 8280,
     "sale_price": 5796,
+    "discount": 30
+  },
+  "https://www.lego.com/ja-jp/product/windmill-village-hut-75636": {
+    "name": "フーシャ村",
+    "url": "https://www.lego.com/ja-jp/product/windmill-village-hut-75636",
+    "regular_price": 4980,
+    "sale_price": 3486,
     "discount": 30
   },
   "https://www.lego.com/ja-jp/product/moneygram-haas-f1-team-vf-24-race-car-77250": {
