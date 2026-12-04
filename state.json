@@ -83,13 +83,6 @@
     "sale_price": 3136,
     "discount": 30
   },
-  "https://www.lego.com/ja-jp/product/fast-and-furious-toyota-supra-mk4-42204": {
-    "name": "Fast and Furious Toyota Supra MK4",
-    "url": "https://www.lego.com/ja-jp/product/fast-and-furious-toyota-supra-mk4-42204",
-    "regular_price": 9980,
-    "sale_price": 6986,
-    "discount": 30
-  },
   "https://www.lego.com/ja-jp/product/the-goblet-of-fire-figures-40791": {
     "name": "炎のゴブレット フィギュア",
     "url": "https://www.lego.com/ja-jp/product/the-goblet-of-fire-figures-40791",
@@ -137,6 +130,13 @@
     "url": "https://www.lego.com/ja-jp/product/galloping-horses-canvas-80119",
     "regular_price": 16980,
     "sale_price": 11886,
+    "discount": 30
+  },
+  "https://www.lego.com/ja-jp/product/drift-raven-figures-40884": {
+    "name": "フィギュア ドリフト＆レイブン",
+    "url": "https://www.lego.com/ja-jp/product/drift-raven-figures-40884",
+    "regular_price": 4980,
+    "sale_price": 3486,
     "discount": 30
   }
 }
