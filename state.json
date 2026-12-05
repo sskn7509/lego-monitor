@@ -27,13 +27,6 @@
     "sale_price": 9786,
     "discount": 30
   },
-  "https://www.lego.com/ja-jp/product/mclaren-f1-team-mcl38-race-car-77251": {
-    "name": "McLaren F1® Team MCL38 レースカー",
-    "url": "https://www.lego.com/ja-jp/product/mclaren-f1-team-mcl38-race-car-77251",
-    "regular_price": 4480,
-    "sale_price": 3136,
-    "discount": 30
-  },
   "https://www.lego.com/ja-jp/product/audi-revolut-f1-team-r26-race-car-77259": {
     "name": "Audi Revolut F1® Team R26 レースカー",
     "url": "https://www.lego.com/ja-jp/product/audi-revolut-f1-team-r26-race-car-77259",
@@ -48,9 +41,30 @@
     "sale_price": 2086,
     "discount": 30
   },
+  "https://www.lego.com/ja-jp/product/mclaren-f1-team-mcl38-race-car-77251": {
+    "name": "McLaren F1® Team MCL38 レースカー",
+    "url": "https://www.lego.com/ja-jp/product/mclaren-f1-team-mcl38-race-car-77251",
+    "regular_price": 4480,
+    "sale_price": 3136,
+    "discount": 30
+  },
+  "https://www.lego.com/ja-jp/product/supply-llama-fishstick-figures-40881": {
+    "name": "補給ラマ＆フィッシュスティック フィギュア",
+    "url": "https://www.lego.com/ja-jp/product/supply-llama-fishstick-figures-40881",
+    "regular_price": 3780,
+    "sale_price": 2646,
+    "discount": 30
+  },
   "https://www.lego.com/ja-jp/product/visa-cash-app-rb-vcarb-01-f1-race-car-77246": {
     "name": "Visa Cash App RB VCARB 01 F1® レースカー",
     "url": "https://www.lego.com/ja-jp/product/visa-cash-app-rb-vcarb-01-f1-race-car-77246",
+    "regular_price": 4480,
+    "sale_price": 3136,
+    "discount": 30
+  },
+  "https://www.lego.com/ja-jp/product/moneygram-haas-f1-team-vf-24-race-car-77250": {
+    "name": "MoneyGram Haas F1® Team VF-24 レースカー",
+    "url": "https://www.lego.com/ja-jp/product/moneygram-haas-f1-team-vf-24-race-car-77250",
     "regular_price": 4480,
     "sale_price": 3136,
     "discount": 30
@@ -62,16 +76,9 @@
     "sale_price": 3486,
     "discount": 30
   },
-  "https://www.lego.com/ja-jp/product/supply-llama-fishstick-figures-40881": {
-    "name": "補給ラマ＆フィッシュスティック フィギュア",
-    "url": "https://www.lego.com/ja-jp/product/supply-llama-fishstick-figures-40881",
-    "regular_price": 3780,
-    "sale_price": 2646,
-    "discount": 30
-  },
-  "https://www.lego.com/ja-jp/product/moneygram-haas-f1-team-vf-24-race-car-77250": {
-    "name": "MoneyGram Haas F1® Team VF-24 レースカー",
-    "url": "https://www.lego.com/ja-jp/product/moneygram-haas-f1-team-vf-24-race-car-77250",
+  "https://www.lego.com/ja-jp/product/aston-martin-aramco-f1-amr24-race-car-77245": {
+    "name": "Aston Martin Aramco F1® AMR24 レースカー",
+    "url": "https://www.lego.com/ja-jp/product/aston-martin-aramco-f1-amr24-race-car-77245",
     "regular_price": 4480,
     "sale_price": 3136,
     "discount": 30
@@ -90,18 +97,18 @@
     "sale_price": 6986,
     "discount": 30
   },
+  "https://www.lego.com/ja-jp/product/windmill-village-hut-75636": {
+    "name": "フーシャ村",
+    "url": "https://www.lego.com/ja-jp/product/windmill-village-hut-75636",
+    "regular_price": 4980,
+    "sale_price": 3486,
+    "discount": 30
+  },
   "https://www.lego.com/ja-jp/product/the-goblet-of-fire-figures-40791": {
     "name": "炎のゴブレット フィギュア",
     "url": "https://www.lego.com/ja-jp/product/the-goblet-of-fire-figures-40791",
     "regular_price": 8280,
     "sale_price": 5796,
-    "discount": 30
-  },
-  "https://www.lego.com/ja-jp/product/aston-martin-aramco-f1-amr24-race-car-77245": {
-    "name": "Aston Martin Aramco F1® AMR24 レースカー",
-    "url": "https://www.lego.com/ja-jp/product/aston-martin-aramco-f1-amr24-race-car-77245",
-    "regular_price": 4480,
-    "sale_price": 3136,
     "discount": 30
   },
   "https://www.lego.com/ja-jp/product/luna-lovegood-thestral-figures-40802": {
@@ -111,16 +118,16 @@
     "sale_price": 2646,
     "discount": 30
   },
-  "https://www.lego.com/ja-jp/product/windmill-village-hut-75636": {
-    "name": "フーシャ村",
-    "url": "https://www.lego.com/ja-jp/product/windmill-village-hut-75636",
+  "https://www.lego.com/ja-jp/product/typewriter-with-flowers-31169": {
+    "name": "花とタイプライター",
+    "url": "https://www.lego.com/ja-jp/product/typewriter-with-flowers-31169",
     "regular_price": 4980,
     "sale_price": 3486,
     "discount": 30
   },
-  "https://www.lego.com/ja-jp/product/typewriter-with-flowers-31169": {
-    "name": "花とタイプライター",
-    "url": "https://www.lego.com/ja-jp/product/typewriter-with-flowers-31169",
+  "https://www.lego.com/ja-jp/product/drift-raven-figures-40884": {
+    "name": "フィギュア ドリフト＆レイブン",
+    "url": "https://www.lego.com/ja-jp/product/drift-raven-figures-40884",
     "regular_price": 4980,
     "sale_price": 3486,
     "discount": 30
@@ -130,13 +137,6 @@
     "url": "https://www.lego.com/ja-jp/product/galloping-horses-canvas-80119",
     "regular_price": 16980,
     "sale_price": 11886,
-    "discount": 30
-  },
-  "https://www.lego.com/ja-jp/product/drift-raven-figures-40884": {
-    "name": "フィギュア ドリフト＆レイブン",
-    "url": "https://www.lego.com/ja-jp/product/drift-raven-figures-40884",
-    "regular_price": 4980,
-    "sale_price": 3486,
     "discount": 30
   }
 }
