@@ -48,18 +48,18 @@
     "sale_price": 3136,
     "discount": 30
   },
-  "https://www.lego.com/ja-jp/product/supply-llama-fishstick-figures-40881": {
-    "name": "補給ラマ＆フィッシュスティック フィギュア",
-    "url": "https://www.lego.com/ja-jp/product/supply-llama-fishstick-figures-40881",
-    "regular_price": 3780,
-    "sale_price": 2646,
-    "discount": 30
-  },
   "https://www.lego.com/ja-jp/product/visa-cash-app-rb-vcarb-01-f1-race-car-77246": {
     "name": "Visa Cash App RB VCARB 01 F1® レースカー",
     "url": "https://www.lego.com/ja-jp/product/visa-cash-app-rb-vcarb-01-f1-race-car-77246",
     "regular_price": 4480,
     "sale_price": 3136,
+    "discount": 30
+  },
+  "https://www.lego.com/ja-jp/product/supply-llama-fishstick-figures-40881": {
+    "name": "補給ラマ＆フィッシュスティック フィギュア",
+    "url": "https://www.lego.com/ja-jp/product/supply-llama-fishstick-figures-40881",
+    "regular_price": 3780,
+    "sale_price": 2646,
     "discount": 30
   },
   "https://www.lego.com/ja-jp/product/moneygram-haas-f1-team-vf-24-race-car-77250": {
@@ -118,13 +118,6 @@
     "sale_price": 2646,
     "discount": 30
   },
-  "https://www.lego.com/ja-jp/product/typewriter-with-flowers-31169": {
-    "name": "花とタイプライター",
-    "url": "https://www.lego.com/ja-jp/product/typewriter-with-flowers-31169",
-    "regular_price": 4980,
-    "sale_price": 3486,
-    "discount": 30
-  },
   "https://www.lego.com/ja-jp/product/drift-raven-figures-40884": {
     "name": "フィギュア ドリフト＆レイブン",
     "url": "https://www.lego.com/ja-jp/product/drift-raven-figures-40884",
@@ -132,11 +125,11 @@
     "sale_price": 3486,
     "discount": 30
   },
-  "https://www.lego.com/ja-jp/product/galloping-horses-canvas-80119": {
-    "name": "春節 駆ける馬",
-    "url": "https://www.lego.com/ja-jp/product/galloping-horses-canvas-80119",
-    "regular_price": 16980,
-    "sale_price": 11886,
+  "https://www.lego.com/ja-jp/product/typewriter-with-flowers-31169": {
+    "name": "花とタイプライター",
+    "url": "https://www.lego.com/ja-jp/product/typewriter-with-flowers-31169",
+    "regular_price": 4980,
+    "sale_price": 3486,
     "discount": 30
   }
 }
