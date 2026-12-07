@@ -34,18 +34,18 @@
     "sale_price": 3136,
     "discount": 30
   },
-  "https://www.lego.com/ja-jp/product/peely-sparkplugs-camp-77075": {
-    "name": "ピーリーとスパークプラグのキャンプ場",
-    "url": "https://www.lego.com/ja-jp/product/peely-sparkplugs-camp-77075",
-    "regular_price": 2980,
-    "sale_price": 2086,
-    "discount": 30
-  },
   "https://www.lego.com/ja-jp/product/mclaren-f1-team-mcl38-race-car-77251": {
     "name": "McLaren F1® Team MCL38 レースカー",
     "url": "https://www.lego.com/ja-jp/product/mclaren-f1-team-mcl38-race-car-77251",
     "regular_price": 4480,
     "sale_price": 3136,
+    "discount": 30
+  },
+  "https://www.lego.com/ja-jp/product/peely-sparkplugs-camp-77075": {
+    "name": "ピーリーとスパークプラグのキャンプ場",
+    "url": "https://www.lego.com/ja-jp/product/peely-sparkplugs-camp-77075",
+    "regular_price": 2980,
+    "sale_price": 2086,
     "discount": 30
   },
   "https://www.lego.com/ja-jp/product/visa-cash-app-rb-vcarb-01-f1-race-car-77246": {
@@ -62,18 +62,18 @@
     "sale_price": 2646,
     "discount": 30
   },
-  "https://www.lego.com/ja-jp/product/moneygram-haas-f1-team-vf-24-race-car-77250": {
-    "name": "MoneyGram Haas F1® Team VF-24 レースカー",
-    "url": "https://www.lego.com/ja-jp/product/moneygram-haas-f1-team-vf-24-race-car-77250",
-    "regular_price": 4480,
-    "sale_price": 3136,
-    "discount": 30
-  },
   "https://www.lego.com/ja-jp/product/baby-elephant-in-the-sky-40814": {
     "name": "雲の上の赤ちゃんゾウ",
     "url": "https://www.lego.com/ja-jp/product/baby-elephant-in-the-sky-40814",
     "regular_price": 4980,
     "sale_price": 3486,
+    "discount": 30
+  },
+  "https://www.lego.com/ja-jp/product/moneygram-haas-f1-team-vf-24-race-car-77250": {
+    "name": "MoneyGram Haas F1® Team VF-24 レースカー",
+    "url": "https://www.lego.com/ja-jp/product/moneygram-haas-f1-team-vf-24-race-car-77250",
+    "regular_price": 4480,
+    "sale_price": 3136,
     "discount": 30
   },
   "https://www.lego.com/ja-jp/product/aston-martin-aramco-f1-amr24-race-car-77245": {
