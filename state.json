@@ -1,11 +1,4 @@
 {
-  "https://www.lego.com/ja-jp/product/river-steamboat-21356": {
-    "name": "蒸気船",
-    "url": "https://www.lego.com/ja-jp/product/river-steamboat-21356",
-    "regular_price": null,
-    "sale_price": null,
-    "discount": null
-  },
   "https://www.lego.com/ja-jp/product/rides-gaming-race-car-60484": {
     "name": "ライド – ゲームレーサー",
     "url": "https://www.lego.com/ja-jp/product/rides-gaming-race-car-60484",
@@ -86,6 +79,13 @@
   "https://www.lego.com/ja-jp/product/moneygram-haas-f1-team-vf-24-race-car-77250": {
     "name": "MoneyGram Haas F1® Team VF-24 レースカー",
     "url": "https://www.lego.com/ja-jp/product/moneygram-haas-f1-team-vf-24-race-car-77250",
+    "regular_price": null,
+    "sale_price": null,
+    "discount": null
+  },
+  "https://www.lego.com/ja-jp/product/aston-martin-aramco-f1-amr24-race-car-77245": {
+    "name": "Aston Martin Aramco F1® AMR24 レースカー",
+    "url": "https://www.lego.com/ja-jp/product/aston-martin-aramco-f1-amr24-race-car-77245",
     "regular_price": null,
     "sale_price": null,
     "discount": null
