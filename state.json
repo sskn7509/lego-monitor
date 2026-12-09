@@ -34,9 +34,9 @@
     "sale_price": null,
     "discount": null
   },
-  "https://www.lego.com/ja-jp/product/visa-cash-app-rb-vcarb-01-f1-race-car-77246": {
-    "name": "Visa Cash App RB VCARB 01 F1® レースカー",
-    "url": "https://www.lego.com/ja-jp/product/visa-cash-app-rb-vcarb-01-f1-race-car-77246",
+  "https://www.lego.com/ja-jp/product/supply-llama-fishstick-figures-40881": {
+    "name": "補給ラマ＆フィッシュスティック フィギュア",
+    "url": "https://www.lego.com/ja-jp/product/supply-llama-fishstick-figures-40881",
     "regular_price": null,
     "sale_price": null,
     "discount": null
@@ -48,23 +48,9 @@
     "sale_price": null,
     "discount": null
   },
-  "https://www.lego.com/ja-jp/product/supply-llama-fishstick-figures-40881": {
-    "name": "補給ラマ＆フィッシュスティック フィギュア",
-    "url": "https://www.lego.com/ja-jp/product/supply-llama-fishstick-figures-40881",
-    "regular_price": null,
-    "sale_price": null,
-    "discount": null
-  },
-  "https://www.lego.com/ja-jp/product/durrr-burger-restaurant-77076": {
-    "name": "ダーバーガー レストラン",
-    "url": "https://www.lego.com/ja-jp/product/durrr-burger-restaurant-77076",
-    "regular_price": null,
-    "sale_price": null,
-    "discount": null
-  },
-  "https://www.lego.com/ja-jp/product/megatron-robot-vehicle-40924": {
-    "name": "Megatron ロボット＆ビークル",
-    "url": "https://www.lego.com/ja-jp/product/megatron-robot-vehicle-40924",
+  "https://www.lego.com/ja-jp/product/visa-cash-app-rb-vcarb-01-f1-race-car-77246": {
+    "name": "Visa Cash App RB VCARB 01 F1® レースカー",
+    "url": "https://www.lego.com/ja-jp/product/visa-cash-app-rb-vcarb-01-f1-race-car-77246",
     "regular_price": null,
     "sale_price": null,
     "discount": null
@@ -76,6 +62,27 @@
     "sale_price": null,
     "discount": null
   },
+  "https://www.lego.com/ja-jp/product/megatron-robot-vehicle-40924": {
+    "name": "Megatron ロボット＆ビークル",
+    "url": "https://www.lego.com/ja-jp/product/megatron-robot-vehicle-40924",
+    "regular_price": null,
+    "sale_price": null,
+    "discount": null
+  },
+  "https://www.lego.com/ja-jp/product/durrr-burger-restaurant-77076": {
+    "name": "ダーバーガー レストラン",
+    "url": "https://www.lego.com/ja-jp/product/durrr-burger-restaurant-77076",
+    "regular_price": null,
+    "sale_price": null,
+    "discount": null
+  },
+  "https://www.lego.com/ja-jp/product/windmill-village-hut-75636": {
+    "name": "フーシャ村",
+    "url": "https://www.lego.com/ja-jp/product/windmill-village-hut-75636",
+    "regular_price": null,
+    "sale_price": null,
+    "discount": null
+  },
   "https://www.lego.com/ja-jp/product/moneygram-haas-f1-team-vf-24-race-car-77250": {
     "name": "MoneyGram Haas F1® Team VF-24 レースカー",
     "url": "https://www.lego.com/ja-jp/product/moneygram-haas-f1-team-vf-24-race-car-77250",
@@ -83,9 +90,9 @@
     "sale_price": null,
     "discount": null
   },
-  "https://www.lego.com/ja-jp/product/aston-martin-aramco-f1-amr24-race-car-77245": {
-    "name": "Aston Martin Aramco F1® AMR24 レースカー",
-    "url": "https://www.lego.com/ja-jp/product/aston-martin-aramco-f1-amr24-race-car-77245",
+  "https://www.lego.com/ja-jp/product/the-goblet-of-fire-figures-40791": {
+    "name": "炎のゴブレット フィギュア",
+    "url": "https://www.lego.com/ja-jp/product/the-goblet-of-fire-figures-40791",
     "regular_price": null,
     "sale_price": null,
     "discount": null
