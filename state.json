@@ -62,13 +62,6 @@
     "sale_price": null,
     "discount": null
   },
-  "https://www.lego.com/ja-jp/product/baby-elephant-in-the-sky-40814": {
-    "name": "雲の上の赤ちゃんゾウ",
-    "url": "https://www.lego.com/ja-jp/product/baby-elephant-in-the-sky-40814",
-    "regular_price": null,
-    "sale_price": null,
-    "discount": null
-  },
   "https://www.lego.com/ja-jp/product/durrr-burger-restaurant-77076": {
     "name": "ダーバーガー レストラン",
     "url": "https://www.lego.com/ja-jp/product/durrr-burger-restaurant-77076",
@@ -79,6 +72,13 @@
   "https://www.lego.com/ja-jp/product/the-goblet-of-fire-figures-40791": {
     "name": "炎のゴブレット フィギュア",
     "url": "https://www.lego.com/ja-jp/product/the-goblet-of-fire-figures-40791",
+    "regular_price": null,
+    "sale_price": null,
+    "discount": null
+  },
+  "https://www.lego.com/ja-jp/product/baby-elephant-in-the-sky-40814": {
+    "name": "雲の上の赤ちゃんゾウ",
+    "url": "https://www.lego.com/ja-jp/product/baby-elephant-in-the-sky-40814",
     "regular_price": null,
     "sale_price": null,
     "discount": null
