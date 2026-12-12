@@ -55,13 +55,6 @@
     "sale_price": null,
     "discount": null
   },
-  "https://www.lego.com/ja-jp/product/megatron-robot-vehicle-40924": {
-    "name": "Megatron ロボット＆ビークル",
-    "url": "https://www.lego.com/ja-jp/product/megatron-robot-vehicle-40924",
-    "regular_price": null,
-    "sale_price": null,
-    "discount": null
-  },
   "https://www.lego.com/ja-jp/product/durrr-burger-restaurant-77076": {
     "name": "ダーバーガー レストラン",
     "url": "https://www.lego.com/ja-jp/product/durrr-burger-restaurant-77076",
@@ -86,6 +79,13 @@
   "https://www.lego.com/ja-jp/product/moneygram-haas-f1-team-vf-24-race-car-77250": {
     "name": "MoneyGram Haas F1® Team VF-24 レースカー",
     "url": "https://www.lego.com/ja-jp/product/moneygram-haas-f1-team-vf-24-race-car-77250",
+    "regular_price": null,
+    "sale_price": null,
+    "discount": null
+  },
+  "https://www.lego.com/ja-jp/product/windmill-village-hut-75636": {
+    "name": "フーシャ村",
+    "url": "https://www.lego.com/ja-jp/product/windmill-village-hut-75636",
     "regular_price": null,
     "sale_price": null,
     "discount": null
