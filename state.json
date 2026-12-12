@@ -20,13 +20,6 @@
     "sale_price": null,
     "discount": null
   },
-  "https://www.lego.com/ja-jp/product/peely-sparkplugs-camp-77075": {
-    "name": "ピーリーとスパークプラグのキャンプ場",
-    "url": "https://www.lego.com/ja-jp/product/peely-sparkplugs-camp-77075",
-    "regular_price": null,
-    "sale_price": null,
-    "discount": null
-  },
   "https://www.lego.com/ja-jp/product/audi-revolut-f1-team-r26-race-car-77259": {
     "name": "Audi Revolut F1® Team R26 レースカー",
     "url": "https://www.lego.com/ja-jp/product/audi-revolut-f1-team-r26-race-car-77259",
@@ -34,9 +27,23 @@
     "sale_price": null,
     "discount": null
   },
+  "https://www.lego.com/ja-jp/product/peely-sparkplugs-camp-77075": {
+    "name": "ピーリーとスパークプラグのキャンプ場",
+    "url": "https://www.lego.com/ja-jp/product/peely-sparkplugs-camp-77075",
+    "regular_price": null,
+    "sale_price": null,
+    "discount": null
+  },
   "https://www.lego.com/ja-jp/product/mclaren-f1-team-mcl38-race-car-77251": {
     "name": "McLaren F1® Team MCL38 レースカー",
     "url": "https://www.lego.com/ja-jp/product/mclaren-f1-team-mcl38-race-car-77251",
+    "regular_price": null,
+    "sale_price": null,
+    "discount": null
+  },
+  "https://www.lego.com/ja-jp/product/visa-cash-app-rb-vcarb-01-f1-race-car-77246": {
+    "name": "Visa Cash App RB VCARB 01 F1® レースカー",
+    "url": "https://www.lego.com/ja-jp/product/visa-cash-app-rb-vcarb-01-f1-race-car-77246",
     "regular_price": null,
     "sale_price": null,
     "discount": null
@@ -51,13 +58,6 @@
   "https://www.lego.com/ja-jp/product/megatron-robot-vehicle-40924": {
     "name": "Megatron ロボット＆ビークル",
     "url": "https://www.lego.com/ja-jp/product/megatron-robot-vehicle-40924",
-    "regular_price": null,
-    "sale_price": null,
-    "discount": null
-  },
-  "https://www.lego.com/ja-jp/product/visa-cash-app-rb-vcarb-01-f1-race-car-77246": {
-    "name": "Visa Cash App RB VCARB 01 F1® レースカー",
-    "url": "https://www.lego.com/ja-jp/product/visa-cash-app-rb-vcarb-01-f1-race-car-77246",
     "regular_price": null,
     "sale_price": null,
     "discount": null
