@@ -89,5 +89,12 @@
     "regular_price": null,
     "sale_price": null,
     "discount": null
+  },
+  "https://www.lego.com/ja-jp/product/drift-raven-figures-40884": {
+    "name": "フィギュア ドリフト＆レイブン",
+    "url": "https://www.lego.com/ja-jp/product/drift-raven-figures-40884",
+    "regular_price": null,
+    "sale_price": null,
+    "discount": null
   }
 }
