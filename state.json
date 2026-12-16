@@ -96,5 +96,19 @@
     "regular_price": null,
     "sale_price": null,
     "discount": null
+  },
+  "https://www.lego.com/ja-jp/product/buggy-the-clowns-circus-tent-75637": {
+    "name": "道化のバギーのサーカス小屋",
+    "url": "https://www.lego.com/ja-jp/product/buggy-the-clowns-circus-tent-75637",
+    "regular_price": null,
+    "sale_price": null,
+    "discount": null
+  },
+  "https://www.lego.com/ja-jp/product/typewriter-with-flowers-31169": {
+    "name": "花とタイプライター",
+    "url": "https://www.lego.com/ja-jp/product/typewriter-with-flowers-31169",
+    "regular_price": null,
+    "sale_price": null,
+    "discount": null
   }
 }
