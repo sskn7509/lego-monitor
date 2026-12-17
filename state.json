@@ -6,13 +6,6 @@
     "sale_price": null,
     "discount": null
   },
-  "https://www.lego.com/ja-jp/product/rides-gaming-race-car-60484": {
-    "name": "ライド – ゲームレーサー",
-    "url": "https://www.lego.com/ja-jp/product/rides-gaming-race-car-60484",
-    "regular_price": null,
-    "sale_price": null,
-    "discount": null
-  },
   "https://www.lego.com/ja-jp/product/audi-revolut-f1-team-r26-race-car-77259": {
     "name": "Audi Revolut F1® Team R26 レースカー",
     "url": "https://www.lego.com/ja-jp/product/audi-revolut-f1-team-r26-race-car-77259",
@@ -121,6 +114,13 @@
   "https://www.lego.com/ja-jp/product/fortune-firecracker-80118": {
     "name": "春節 フォーチュンファイアクラッカー",
     "url": "https://www.lego.com/ja-jp/product/fortune-firecracker-80118",
+    "regular_price": null,
+    "sale_price": null,
+    "discount": null
+  },
+  "https://www.lego.com/ja-jp/product/groot-key-chain-854291": {
+    "name": "キーリング グルート",
+    "url": "https://www.lego.com/ja-jp/product/groot-key-chain-854291",
     "regular_price": null,
     "sale_price": null,
     "discount": null
