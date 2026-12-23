@@ -1,11 +1,4 @@
 {
-  "https://www.lego.com/ja-jp/product/river-steamboat-21356": {
-    "name": "蒸気船",
-    "url": "https://www.lego.com/ja-jp/product/river-steamboat-21356",
-    "regular_price": null,
-    "sale_price": null,
-    "discount": null
-  },
   "https://www.lego.com/ja-jp/product/williams-racing-fw14b-nigel-mansell-10353": {
     "name": "Williams Racing FW14B & Nigel Mansell",
     "url": "https://www.lego.com/ja-jp/product/williams-racing-fw14b-nigel-mansell-10353",
@@ -100,6 +93,13 @@
   "https://www.lego.com/ja-jp/product/galloping-horses-canvas-80119": {
     "name": "春節 駆ける馬",
     "url": "https://www.lego.com/ja-jp/product/galloping-horses-canvas-80119",
+    "regular_price": null,
+    "sale_price": null,
+    "discount": null
+  },
+  "https://www.lego.com/ja-jp/product/fortune-firecracker-80118": {
+    "name": "春節 フォーチュンファイアクラッカー",
+    "url": "https://www.lego.com/ja-jp/product/fortune-firecracker-80118",
     "regular_price": null,
     "sale_price": null,
     "discount": null
